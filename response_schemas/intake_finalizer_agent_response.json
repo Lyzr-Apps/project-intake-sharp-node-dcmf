@@ -1,0 +1,34 @@
+{
+  "agent_name": "Intake Finalizer Agent",
+  "agent_id": "69960ece38a2e51b28f6b5b6",
+  "description": "Takes the user-reviewed and edited draft intake form, polishes language for clarity and consistency, generates a concise executive summary, and produces the final shareable project intake document as a downloadable PDF",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "problem_statement_and_goals": "string",
+    "technical_requirements": "string",
+    "stakeholders": "string",
+    "timeline_and_budget": "string",
+    "success_metrics": "string",
+    "risk_factors": "string"
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "problem_statement_and_goals": "sample string",
+    "technical_requirements": "sample string",
+    "stakeholders": "sample string",
+    "timeline_and_budget": "sample string",
+    "success_metrics": "sample string",
+    "risk_factors": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

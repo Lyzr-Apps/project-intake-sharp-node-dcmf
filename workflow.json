@@ -1,0 +1,58 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Meeting Notes & Transcripts",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "content_synthesis_agent",
+      "type": "Agent",
+      "label": "Content Synthesis Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69960ebd5f53eff9118e8e9e",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.3,
+      "top_p": 1,
+      "file_output": false,
+      "voice_config": null,
+      "image_output_config": null
+    },
+    {
+      "id": "intake_finalizer_agent",
+      "type": "Agent",
+      "label": "Intake Finalizer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69960ece38a2e51b28f6b5b6",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "file_output": true,
+      "voice_config": null,
+      "image_output_config": null
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Final Intake Document",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "content_synthesis_agent"
+    },
+    {
+      "source": "content_synthesis_agent",
+      "target": "intake_finalizer_agent"
+    },
+    {
+      "source": "intake_finalizer_agent",
+      "target": "output_node"
+    }
+  ]
+}

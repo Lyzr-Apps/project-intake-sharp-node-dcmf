@@ -1,0 +1,38 @@
+{
+  "agent_name": "Content Synthesis Agent",
+  "agent_id": "69960ebd5f53eff9118e8e9e",
+  "description": "Ingests unstructured meeting notes, transcripts, and conversation logs; extracts and organizes information into structured intake form fields (problem statement, goals, stakeholders, technical requirements, timeline, budget, success metrics, risks/assumptions); flags missing information and inconsistencies for user review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "problem_statement_and_goals": "string",
+    "technical_requirements": "string",
+    "stakeholders": "string",
+    "timeline_and_budget": "string",
+    "success_metrics": "string",
+    "risk_factors": "string",
+    "flags": [
+      {
+        "section": "string",
+        "flag_type": "string",
+        "description": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "problem_statement_and_goals": "sample string",
+    "technical_requirements": "sample string",
+    "stakeholders": "sample string",
+    "timeline_and_budget": "sample string",
+    "success_metrics": "sample string",
+    "risk_factors": "sample string",
+    "flags": [
+      {
+        "section": "sample string",
+        "flag_type": "sample string",
+        "description": "sample string"
+      }
+    ]
+  }
+}

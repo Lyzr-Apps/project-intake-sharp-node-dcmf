@@ -1,0 +1,34 @@
+{
+  "agents": [
+    {
+      "agent_id": "69960ebd5f53eff9118e8e9e",
+      "name": "Content Synthesis Agent",
+      "type": "independent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.3,
+      "top_p": 1,
+      "file_output": false,
+      "voice_config": null,
+      "image_output_config": null,
+      "response_schema_file": "response_schemas/content_synthesis_agent_response.json"
+    },
+    {
+      "agent_id": "69960ece38a2e51b28f6b5b6",
+      "name": "Intake Finalizer Agent",
+      "type": "independent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "file_output": true,
+      "voice_config": null,
+      "image_output_config": null,
+      "response_schema_file": "response_schemas/intake_finalizer_agent_response.json"
+    }
+  ],
+  "rag_ids": [],
+  "schedule_ids": [],
+  "schedules": [],
+  "workflow_file": "workflow.json"
+}
